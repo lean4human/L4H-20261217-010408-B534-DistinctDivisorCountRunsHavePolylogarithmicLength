@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-010408-B534-DistinctDivisorCountRunsHavePolylogarithmicLength",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "670a9b1e3398bd61a9093db6c96e01aa3d457a66a293c8863f146feaadbfd4f0",
+      "source": {
+        "revision": "1eae13411067d529cd315c228792adf79086e7fa",
+        "path": "README.md",
+        "sha256": "3f352200b2c02f4ab724ac04b3849477e7c47899183cb72625487d6dca42e66c",
+        "authors": [
+          "Paul Erdős",
+          "Leon Mirsky"
+        ],
+        "locator": "Erdős Problems, Problem 945, main statement, the polylogarithmic upper-bound question immediately after the request to estimate the maximum run length, and the following sentence beginning “In other words”.",
+        "prior_credit": "Erdős and Mirsky introduced the maximum run length and established the bounds on printed page 258. T. F. Bloom’s problem page records the explicit upper-bound question in two equivalent forms. Formal Conjectures records both formulations."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does there exist a real constant $C>0$ such that, for all sufficiently large real $x$,\n$$\nF(x)\\le (\\log x)^C?\n$$\nEquivalently, does there exist a real constant $D>0$ such that, for every sufficiently large real $x$, the interval $[x,x+(\\log x)^D]$ contains two distinct positive integers with the same number of positive divisors?",
+          "title": "Erdős Problem 945 on a polylogarithmic bound for runs with distinct divisor counts",
+          "value": "The bound would control the length of every run with pairwise distinct divisor counts and give a uniform interval length that forces a repeated count."
+        },
+        "zh": {
+          "statement": "是否存在实常数 $C>0$，使得对所有充分大的实数 $x$，都有\n$$\nF(x)\\le (\\log x)^C?\n$$\n等价地，是否存在实常数 $D>0$，使得对每个充分大的实数 $x$，区间 $[x,x+(\\log x)^D]$ 都含有两个不同的正整数，且它们的正约数个数相等？",
+          "title": "约数个数互异的连续整数段的多对数上界（Erdős 问题 945）",
+          "value": "该上界将控制每段约数个数两两不同的连续整数的长度，并给出保证区间内出现重复约数个数的统一长度。"
+        }
+      }
+    }
+  }
 }
